@@ -5,13 +5,11 @@ A practical API documentation portfolio project based on an illustrative automot
 > **Important:** This is a learning and portfolio example. The endpoints, hostnames, payloads, and behaviors in this repository are illustrative and are not verified Tekion production APIs.
 
 ## Scenario
-
 ABC Motors uses an automotive retail application. A dealership employee searches its inventory for a 2025 white Toyota Camry. The application sends a request to an inventory API, the backend retrieves matching records, and the application displays the results.
 
 The dealership employee is the end user. The application calls the API automatically; the employee does not write API requests. Developers build or integrate applications that call the API.
 
 ## Documentation workflow
-
 1. Receive a documentation task and understand its scope.
 2. Meet with the developer and gather API requirements.
 3. Review the API contract (for example, an OpenAPI specification).
@@ -32,7 +30,6 @@ The dealership employee is the end user. The application calls the API automatic
 These endpoints are illustrative and must be confirmed against an actual API contract before use.
 
 ## Documentation pages
-
 - [API overview](docs/01-api-overview.md)
 - [Information gathering](docs/02-information-gathering.md)
 - [API specifications](docs/03-api-specifications.md)
@@ -45,6 +42,16 @@ These endpoints are illustrative and must be confirmed against an actual API con
 - [Maintenance](docs/10-maintenance.md)
 - [Illustrative OpenAPI file](openapi/vehicle-inventory.yaml)
 
+## End-user documentation sample
+
+This repository also includes a separate documentation project based on the real Trello SaaS product.
+
+- [Trello End-User Guide](user-guides/trello/README.md)
+- [Complete user guide](user-guides/trello/user-guide.md)
+- [Trello documentation research sources](user-guides/trello/source-notes.md)
+
+The Trello guide is an independent portfolio sample based on publicly available Atlassian Support documentation. It is not official Atlassian documentation.
+
 ## Roles
 
 ### Developer
@@ -54,7 +61,6 @@ Designs and implements the API, defines the contract, tests behavior, and confir
 Gathers information, reviews the contract, tests examples, writes clear documentation, coordinates review, publishes, and maintains content.
 
 ## Tools used in this example
-
 - Jira: task tracking
 - Confluence: collaboration and internal knowledge sharing
 - OpenAPI / Swagger: API contract and reference
@@ -63,7 +69,6 @@ Gathers information, reviews the contract, tests examples, writes clear document
 - GitHub: version control and publishing workflow
 
 ## Accuracy and security notes
-
 - Replace example hostnames with approved environment URLs.
 - Never commit real API keys, access tokens, passwords, customer data, or other secrets.
 - Use only authorized test credentials and test data.
